@@ -1,4 +1,4 @@
-# Deucarian Tweens
+# KernKit Tweens
 
 Version: 0.3.0 (development channel)
 
@@ -54,7 +54,7 @@ snapshot, clone the profile or curve before starting playback, outside the hot
 path. Previewing only samples the profile: it never changes scene objects.
 The shared Editor package owns controls, colors and responsive layout. Inspectors
 reuse those forms without embedding the Control Center sidebar or scale footer.
-This native editor design requires Deucarian Editor 1.11.0 or newer and the expanded
+This native editor design requires KernKit Editor 1.11.0 or newer and the expanded
 preset list requires Common 0.3.0 or newer.
 
 ## Explicit lifecycle
@@ -139,7 +139,7 @@ declare these Git dependencies in its Packages/manifest.json:
 
 Merge these entries into the existing dependency object; preserve the project's
 other packages. Editor must resolve to 1.11.0 or newer and Common to 0.3.0 or newer. Git dependencies are
-explicit because Unity cannot obtain Deucarian packages from npm/scoped registry.
+explicit because Unity cannot obtain KernKits from npm/scoped registry.
 
 CI runs the shared canonical validators against the pinned
 [development-publication review](https://github.com/Deucarian/Package-Registry/blob/ff7a5c596358b0244a1d0d6df6f006aeaaae16d0/TWEENS_DEVELOPMENT_PUBLICATION.md).
